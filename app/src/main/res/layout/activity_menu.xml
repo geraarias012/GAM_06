@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MenuActivity"
+    android:background="@color/fondo"
+    android:orientation="vertical">
+
+    <Button
+        android:id="@+id/mRv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/btn"
+        android:text="Recycler View "
+        android:textSize="22sp"
+        android:fontFamily="sans-serif-thin"
+        android:textFontWeight="@integer/material_motion_duration_long_2"
+        android:textColor="@color/white"
+        android:layout_marginHorizontal="55dp"
+        android:padding="15dp"
+        android:layout_marginTop="150dp"/>
+
+    <Button
+        android:id="@+id/creditos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/btn"
+        android:text="créditos"
+        android:textColor="@color/white"
+        android:textSize="22sp"
+        android:fontFamily="sans-serif-thin"
+        android:textFontWeight="@integer/material_motion_duration_long_2"
+        android:layout_marginHorizontal="55dp"
+        android:padding="15dp"
+        android:layout_marginTop="100dp"/>
+    <Button
+        android:id="@+id/salir"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/btn"
+        android:text="salir"
+        android:textSize="22sp"
+        android:textColor="@color/white"
+        android:fontFamily="sans-serif-thin"
+        android:textFontWeight="@integer/material_motion_duration_long_2"
+        android:layout_marginHorizontal="55dp"
+        android:padding="15dp"
+        android:layout_marginTop="100dp"/>
+
+</LinearLayout>
